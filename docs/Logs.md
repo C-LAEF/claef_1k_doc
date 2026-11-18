@@ -4,6 +4,13 @@ title: Changes in C-LAEF 1k suite
 nav_order: 8
 ---
 
+### 18.11.2026 09 UTC
+-  Autumn 2026 upgrade
+-  Update dynamic settings
+-  Bugfix for solar radiation
+-  Reduce maximum node usage 
+-  https://github.com/C-LAEF/claef_1k/releases/tag/v1.2.0
+
 ### 29.09.2026 06 UTC
 - Technical update, input of 927 uses files disseminated to user zacs, include HARP FCTables in mirroring, switch off transfer of copied control member to GSA
 
