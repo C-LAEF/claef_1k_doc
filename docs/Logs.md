@@ -4,6 +4,9 @@ title: Changes in C-LAEF 1k suite
 nav_order: 8
 ---
 
+### 15.12.2026 09 UTC
+-  Update of snowfall line calculation 
+
 ### 18.11.2026 09 UTC
 -  Autumn 2026 upgrade
 -  Update dynamic settings
